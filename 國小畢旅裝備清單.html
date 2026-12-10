@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>國小畢業旅行超完整裝備清單 3.0</title>
+  <style>
+    :root {
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --success: #16a34a;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.08), 0 2px 4px -2px rgb(0 0 0 / 0.06);
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #1e40af 0%, #3b82f6 50%, #60a5fa 100%);
+      color: white;
+      padding: 1.5rem 1rem 1.25rem;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .header-inner {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    header h1 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    header .subtitle {
+      font-size: 0.85rem;
+      opacity: 0.9;
+      margin-bottom: 1rem;
+    }
+
+    /* Progress */
+    .progress-section {
+      background: rgba(255,255,255,0.15);
+      border-radius: 10px;
+      padding: 0.75rem 1rem;
+      backdrop-filter: blur(8px);
+    }
+
+    .progress-info {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.4rem;
+      font-size: 0.9rem;
+    }
+
+    .progress-bar-bg {
+      height: 10px;
+      background: rgba(255,255,255,0.3);
+      border-radius: 99px;
+      overflow: hidden;
+    }
+
+    .progress-bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #4ade80, #22c55e);
+      border-radius: 99px;
+      transition: width 0.35s ease;
+      width: 0%;
+    }
+
+    /* Controls */
+    .controls {
+      max-width: 900px;
+      margin: 1rem auto;
+      padding: 0 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+    }
+
+    .search-box {
+      flex: 1;
+      min-width: 200px;
+      position: relative;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 0.7rem 1rem 0.7rem 2.5rem;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      font-size: 0.95rem;
+      background: var(--card);
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .search-box input:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+    }
+
+    .search-box::before {
+      content: "🔍";
+      position: absolute;
+      left: 0.85rem;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 1rem;
+      pointer-events: none;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.65rem 1.1rem;
+      border: none;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.15s, box-shadow 0.15s, background 0.2s;
+      white-space: nowrap;
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn-print {
+      background: var(--primary);
+      color: white;
+    }
+
+    .btn-print:hover {
+      background: var(--primary-dark);
+    }
+
+    .btn-reset {
+      background: #fee2e2;
+      color: #b91c1c;
+    }
+
+    .btn-reset:hover {
+      background: #fecaca;
+    }
+
+    .btn-expand {
+      background: #e0e7ff;
+      color: #3730a3;
+    }
+
+    .btn-expand:hover {
+      background: #c7d2fe;
+    }
+
+    /* Category nav */
+    .cat-nav {
+      max-width: 900px;
+      margin: 0 auto 1rem;
+      padding: 0 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .cat-nav button {
+      padding: 0.4rem 0.75rem;
+      border: 1.5px solid var(--border);
+      border-radius: 99px;
+      background: var(--card);
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: all 0.2s;
+      color: var(--text);
+    }
+
+    .cat-nav button:hover,
+    .cat-nav button.active {
+      background: var(--primary);
+      color: white;
+      border-color: var(--primary);
+    }
+
+    /* Main content */
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 1rem 3rem;
+    }
+
+    .category {
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      margin-bottom: 1.25rem;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .category-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.9rem 1.1rem;
+      background: linear-gradient(90deg, #f1f5f9, #f8fafc);
+      cursor: pointer;
+      user-select: none;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .category-header:hover {
+      background: #eef2ff;
+    }
+
+    .category-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .category-stats {
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .category-stats .done {
+      color: var(--success);
+      font-weight: 700;
+    }
+
+    .category-body {
+      padding: 0.5rem 0.75rem 0.75rem;
+    }
+
+    .category.collapsed .category-body {
+      display: none;
+    }
+
+    .category.collapsed .toggle-icon {
+      transform: rotate(-90deg);
+    }
+
+    .toggle-icon {
+      transition: transform 0.2s;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    /* Items */
+    .item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.7rem;
+      padding: 0.55rem 0.6rem;
+      border-radius: 8px;
+      transition: background 0.15s;
+      cursor: pointer;
+    }
+
+    .item:hover {
+      background: #f1f5f9;
+    }
+
+    .item.checked {
+      opacity: 0.65;
+    }
+
+    .item.checked .item-label {
+      text-decoration: line-through;
+      color: var(--muted);
+    }
+
+    .item input[type="checkbox"] {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 1.25rem;
+      height: 1.25rem;
+      min-width: 1.25rem;
+      border: 2px solid #94a3b8;
+      border-radius: 6px;
+      margin-top: 0.15rem;
+      cursor: pointer;
+      position: relative;
+      transition: all 0.2s;
+      background: white;
+    }
+
+    .item input[type="checkbox"]:checked {
+      background: var(--success);
+      border-color: var(--success);
+    }
+
+    .item input[type="checkbox"]:checked::after {
+      content: "✓";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    .item-label {
+      font-size: 0.95rem;
+      flex: 1;
+      word-break: break-word;
+    }
+
+    /* Hidden when filtered */
+    .item.hidden,
+    .category.hidden {
+      display: none !important;
+    }
+
+    /* Notes */
+    .notes {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-radius: var(--radius);
+      padding: 1.25rem 1.5rem;
+      margin-top: 1.5rem;
+    }
+
+    .notes h3 {
+      font-size: 1rem;
+      margin-bottom: 0.75rem;
+      color: #92400e;
+    }
+
+    .notes ul {
+      padding-left: 1.25rem;
+      font-size: 0.9rem;
+      color: #78350f;
+    }
+
+    .notes li {
+      margin-bottom: 0.45rem;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 1.5rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: #1e293b;
+      color: white;
+      padding: 0.7rem 1.4rem;
+      border-radius: 99px;
+      font-size: 0.9rem;
+      opacity: 0;
+      transition: all 0.3s ease;
+      z-index: 999;
+      pointer-events: none;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Print styles */
+    @media print {
+      body {
+        background: white;
+      }
+
+      header {
+        position: static;
+        background: #1e40af !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        box-shadow: none;
+        padding: 1rem;
+      }
+
+      .controls,
+      .cat-nav,
+      .btn,
+      .toggle-icon,
+      .search-box {
+        display: none !important;
+      }
+
+      .category {
+        box-shadow: none;
+        border: 1px solid #ccc;
+        break-inside: avoid;
+        margin-bottom: 0.75rem;
+      }
+
+      .category-header {
+        background: #f1f5f9 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .category.collapsed .category-body {
+        display: block !important;
+      }
+
+      .item {
+        padding: 0.3rem 0.4rem;
+      }
+
+      .item input[type="checkbox"] {
+        border: 1.5px solid #666;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .item input[type="checkbox"]:checked {
+        background: #16a34a !important;
+        border-color: #16a34a !important;
+      }
+
+      .progress-section {
+        background: rgba(255,255,255,0.2) !important;
+      }
+
+      .notes {
+        break-inside: avoid;
+      }
+
+      footer {
+        display: none;
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.15rem;
+      }
+
+      .controls {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .btn {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <h1>🧳 國小畢業旅行超完整裝備清單 3.0</h1>
+      <p class="subtitle">加強擴充版｜更多行李、交通、住宿、用餐、健康與出發檢查項目</p>
+      <div class="progress-section">
+        <div class="progress-info">
+          <span>📊 打包進度</span>
+          <span id="progressText">0 / 0 （0%）</span>
+        </div>
+        <div class="progress-bar-bg">
+          <div class="progress-bar-fill" id="progressBar"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="controls">
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="搜尋物品..." autocomplete="off">
+    </div>
+    <button class="btn btn-expand" id="btnExpandAll">📂 全部展開</button>
+    <button class="btn btn-print" onclick="window.print()">🖨️ 一鍵列印</button>
+    <button class="btn btn-reset" id="btnReset">🗑️ 清除勾選</button>
+  </div>
+
+  <nav class="cat-nav" id="catNav"></nav>
+
+  <main id="mainContent"></main>
+
+  <div class="notes">
+    <h3>⚠️ 重要提醒</h3>
+    <ul>
+      <li>這份清單是備選項目，不代表每一樣都必須攜帶；請依畢旅行程、天氣、天數及行李空間取捨。</li>
+      <li>手機、行動電源、相機、遊戲用品、零食及交換禮物，請先確認學校規定。</li>
+      <li>藥品請由家長與老師確認，依標示或醫囑使用；不要與同學共用藥品。</li>
+      <li>剪刀、工具及其他可能受限制的物品，請先詢問老師，不要自行攜帶。</li>
+      <li>重要證件、房卡、現金及個人物品，請依老師指示妥善保管。</li>
+    </ul>
+  </div>
+
+  <footer>
+    國小畢業旅行超完整裝備清單 3.0 · 勾選進度自動儲存於本機
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    // ===== Data =====
+    const categories = [
+      {
+        id: "personal",
+        icon: "📝",
+        title: "隨身與重要物品",
+        items: [
+          "健保卡",
+          "現金（鈔票與零錢）",
+          "悠遊卡／一卡通",
+          "隨身小背包",
+          "主行李箱／大旅行袋",
+          "摺疊環保購物袋",
+          "零錢包",
+          "行李吊牌（姓名、聯絡方式）",
+          "緊急聯絡人資料卡",
+          "家長聯絡電話卡",
+          "畢旅行程表",
+          "集合地點資訊",
+          "飯店地址及電話",
+          "房間及遊覽車分組資料",
+          "個人物品清點表",
+          "個人過敏資訊卡",
+          "少量備用現金",
+          "重要物品保管小袋",
+          "備用聯絡方式紙本"
+        ]
+      },
+      {
+        id: "clothes",
+        icon: "👕",
+        title: "衣物與鞋子",
+        items: [
+          "日常便服（依天數準備）",
+          "內衣褲（依天數準備）",
+          "襪子（依天數準備）",
+          "睡衣／輕便家居服",
+          "防風薄外套",
+          "保暖外套",
+          "好走的運動鞋",
+          "運動涼鞋／洞洞鞋",
+          "輕便拖鞋",
+          "遮陽帽／棒球帽",
+          "室內保暖襪",
+          "防曬袖套",
+          "替換鞋墊",
+          "備用鞋帶",
+          "備用上衣",
+          "備用長褲",
+          "雨天替換衣物",
+          "衣物收納袋",
+          "髒衣服專用袋",
+          "鞋子專用收納袋"
+        ]
+      },
+      {
+        id: "toiletries",
+        icon: "🎒",
+        title: "盥洗與個人護理",
+        items: [
+          "個人水壺／保溫瓶",
+          "牙刷與牙膏",
+          "小毛巾／浴巾",
+          "洗面乳",
+          "沐浴乳／旅行沐浴組",
+          "洗髮精",
+          "潤髮乳",
+          "梳子／髮圈",
+          "防曬乳",
+          "防蚊液",
+          "袖珍包面紙",
+          "濕紙巾",
+          "乾洗手",
+          "備用口罩",
+          "護唇膏",
+          "牙線棒",
+          "隨身小鏡子",
+          "棉花棒",
+          "吸油面紙",
+          "暖暖包（視天氣）",
+          "備用眼鏡／眼鏡盒／眼鏡布",
+          "眼鏡防滑套",
+          "洗澡沐浴球",
+          "洗澡用防水收納袋",
+          "指甲剪（依規定）",
+          "衣物去污筆",
+          "旅行用洗衣精（如有需要）",
+          "口罩收納袋",
+          "衛生紙補充包",
+          "個人衛生用品（依自身需要）"
+        ]
+      },
+      {
+        id: "electronics",
+        icon: "📱",
+        title: "3C 與電子用品",
+        items: [
+          "手機（依學校規定）",
+          "行動電源（依規定）",
+          "充電頭與充電線",
+          "備用充電線",
+          "多孔 USB 充電器（確認可使用）",
+          "手機掛繩",
+          "手錶",
+          "耳機",
+          "手持小電風扇",
+          "相機／拍立得（依規定）",
+          "相機記憶卡",
+          "相機備用電池",
+          "手機鏡頭擦拭布",
+          "手機支架",
+          "自拍棒（依規定）",
+          "相機收納包",
+          "充電線收納盒",
+          "電子設備防撞保護袋",
+          "設備姓名標籤",
+          "設備使用及保管清單"
+        ]
+      },
+      {
+        id: "entertainment",
+        icon: "🎉",
+        title: "休閒娛樂與紀念",
+        items: [
+          "撲克牌／桌遊卡牌",
+          "旅行桌遊",
+          "UNO 卡牌",
+          "魔術方塊",
+          "小型益智玩具",
+          "零食／糖果（先確認規定）",
+          "集章本",
+          "小筆記本",
+          "原子筆／鉛筆",
+          "備用筆芯",
+          "橡皮擦",
+          "便條紙",
+          "紀念貼紙",
+          "旅行紀念冊",
+          "簽名紀念本",
+          "拍照小道具",
+          "團體合照道具",
+          "同學交換小禮物（先確認規定）",
+          "景點紀念品收納袋",
+          "旅行觀察紀錄表",
+          "景點任務卡",
+          "小型畫冊／塗鴉本"
+        ]
+      },
+      {
+        id: "packing",
+        icon: "🛠️",
+        title: "行李收納與實用工具",
+        items: [
+          "行李箱密碼鎖（依規定）",
+          "行李箱束帶",
+          "衣物收納袋",
+          "旅行用壓縮袋",
+          "小型洗衣袋",
+          "行李箱內部分隔袋",
+          "防水收納袋",
+          "備用夾鏈袋",
+          "大塑膠袋／垃圾袋",
+          "小型垃圾袋",
+          "橡皮筋／封口夾",
+          "姓名貼紙",
+          "顏色分裝小包",
+          "S 型掛勾／登山扣",
+          "備用摺疊旅行袋",
+          "小型手電筒",
+          "小型手提袋",
+          "行李箱輪子清潔濕巾",
+          "行李箱內物品配置圖",
+          "小型記事夾／資料夾",
+          "安全別針（由成人協助使用）"
+        ]
+      },
+      {
+        id: "weather",
+        icon: "🌦️",
+        title: "天氣、戶外與交通",
+        items: [
+          "輕便雨衣",
+          "摺疊傘",
+          "備用雨衣",
+          "手機防水袋",
+          "太陽眼鏡",
+          "防水鞋套（視行程）",
+          "防水帽／遮陽帽",
+          "涼感毛巾",
+          "輕便遮陽扇",
+          "防曬袖套",
+          "暈車袋",
+          "交通票卡",
+          "車上用小垃圾袋",
+          "車上閱讀小書",
+          "車窗遮陽用品（先詢問老師）",
+          "集合點辨識小卡",
+          "遊覽車座位／車號紀錄卡"
+        ]
+      },
+      {
+        id: "sleep",
+        icon: "🛏️",
+        title: "住宿與睡眠",
+        items: [
+          "眼罩",
+          "耳塞（先確認住宿及安全需求）",
+          "小型抱枕",
+          "個人小毯子（確認飯店是否提供）",
+          "睡眠用小夜燈（依規定）",
+          "室內拖鞋",
+          "床邊收納袋",
+          "睡前閱讀小書",
+          "隔天衣物預先分裝袋",
+          "起床鬧鐘／手錶鬧鈴",
+          "房卡收納小袋（如有發放）",
+          "房間物品檢查清單"
+        ]
+      },
+      {
+        id: "food",
+        icon: "🍱",
+        title: "飲食與用餐",
+        items: [
+          "水壺",
+          "環保餐具（筷子、湯匙）",
+          "餐具收納袋",
+          "可重複使用吸管（有需要再帶）",
+          "餐巾紙",
+          "小包濕紙巾",
+          "食物過敏提醒卡",
+          "可密封的小點心（確認規定）",
+          "空水瓶／補水用容器",
+          "餐後垃圾袋"
+        ]
+      },
+      {
+        id: "health",
+        icon: "💊",
+        title: "健康與簡易護理",
+        items: [
+          "個人常備藥（依家長／老師及醫囑）",
+          "暈車藥（依指示）",
+          "OK 繃",
+          "蚊蟲止癢用品",
+          "個人防過敏用品（依醫囑）",
+          "口罩備品",
+          "小型急救包（由成人保管）",
+          "體溫計（由成人準備，如需要）",
+          "個人健康注意事項卡",
+          "緊急求助聯絡資訊"
+        ]
+      },
+      {
+        id: "checklist",
+        icon: "🧾",
+        title: "出發前與返家檢查",
+        items: [
+          "確認集合時間與地點",
+          "確認行李尺寸及重量規定",
+          "確認學校禁帶物品",
+          "確認手機及電子用品規定",
+          "確認住宿用品是否提供",
+          "確認天氣預報",
+          "確認交通及景點行程",
+          "行李貼上姓名標籤",
+          "重要物品拍照留存",
+          "出發前檢查房間與抽屜",
+          "退房時檢查床底及衣櫃",
+          "確認房卡已歸還",
+          "確認紀念品及購物袋",
+          "返家後清點並整理衣物"
+        ]
+      }
+    ];
+
+    // ===== State =====
+    const STORAGE_KEY = "bilu_packing_checklist_v3";
+    let checked = {};
+
+    // ===== Init =====
+    function loadState() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) checked = JSON.parse(saved);
+      } catch (e) {
+        checked = {};
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(checked));
+      } catch (e) {}
+    }
+
+    function itemKey(catId, item) {
+      return catId + "::" + item;
+    }
+
+    function isChecked(catId, item) {
+      return !!checked[itemKey(catId, item)];
+    }
+
+    function setChecked(catId, item, val) {
+      const key = itemKey(catId, item);
+      if (val) checked[key] = true;
+      else delete checked[key];
+      saveState();
+    }
+
+    // ===== Render =====
+    function render() {
+      const main = document.getElementById("mainContent");
+      const nav = document.getElementById("catNav");
+      main.innerHTML = "";
+      nav.innerHTML = "";
+
+      categories.forEach((cat, idx) => {
+        // Nav button
+        const navBtn = document.createElement("button");
+        navBtn.textContent = cat.icon + " " + cat.title;
+        navBtn.dataset.cat = cat.id;
+        navBtn.addEventListener("click", () => {
+          const el = document.getElementById("cat-" + cat.id);
+          if (el) {
+            el.classList.remove("collapsed");
+            el.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+        nav.appendChild(navBtn);
+
+        // Category card
+        const section = document.createElement("section");
+        section.className = "category";
+        section.id = "cat-" + cat.id;
+        section.dataset.cat = cat.id;
+
+        const doneCount = cat.items.filter(i => isChecked(cat.id, i)).length;
+        const total = cat.items.length;
+
+        section.innerHTML = `
+          <div class="category-header">
+            <div class="category-title">
+              <span class="toggle-icon">▼</span>
+              ${cat.icon} ${cat.title}
+            </div>
+            <div class="category-stats">
+              <span class="done">${doneCount}</span> / ${total}
+            </div>
+          </div>
+          <div class="category-body"></div>
+        `;
+
+        const body = section.querySelector(".category-body");
+        cat.items.forEach(item => {
+          const div = document.createElement("div");
+          div.className = "item" + (isChecked(cat.id, item) ? " checked" : "");
+          div.dataset.item = item;
+          div.dataset.cat = cat.id;
+
+          const cb = document.createElement("input");
+          cb.type = "checkbox";
+          cb.checked = isChecked(cat.id, item);
+          cb.id = itemKey(cat.id, item);
+
+          const label = document.createElement("label");
+          label.className = "item-label";
+          label.htmlFor = cb.id;
+          label.textContent = item;
+
+          div.appendChild(cb);
+          div.appendChild(label);
+
+          // Toggle on click anywhere
+          div.addEventListener("click", (e) => {
+            if (e.target === cb) return; // already handled
+            cb.checked = !cb.checked;
+            handleCheck(cat.id, item, cb.checked, div, section);
+          });
+
+          cb.addEventListener("change", () => {
+            handleCheck(cat.id, item, cb.checked, div, section);
+          });
+
+          body.appendChild(div);
+        });
+
+        // Collapse toggle
+        section.querySelector(".category-header").addEventListener("click", () => {
+          section.classList.toggle("collapsed");
+        });
+
+        main.appendChild(section);
+      });
+
+      updateProgress();
+    }
+
+    function handleCheck(catId, item, val, itemEl, sectionEl) {
+      setChecked(catId, item, val);
+      itemEl.classList.toggle("checked", val);
+
+      // Update category stats
+      const cat = categories.find(c => c.id === catId);
+      const done = cat.items.filter(i => isChecked(catId, i)).length;
+      sectionEl.querySelector(".category-stats .done").textContent = done;
+
+      updateProgress();
+      showToast(val ? "已勾選 ✓" : "已取消勾選");
+    }
+
+    function updateProgress() {
+      let total = 0, done = 0;
+      categories.forEach(cat => {
+        total += cat.items.length;
+        done += cat.items.filter(i => isChecked(cat.id, i)).length;
+      });
+      const pct = total === 0 ? 0 : Math.round((done / total) * 100);
+      document.getElementById("progressText").textContent = `${done} / ${total} （${pct}%）`;
+      document.getElementById("progressBar").style.width = pct + "%";
+    }
+
+    // ===== Search =====
+    function applySearch(query) {
+      query = query.trim().toLowerCase();
+      document.querySelectorAll(".category").forEach(section => {
+        let anyVisible = false;
+        section.querySelectorAll(".item").forEach(itemEl => {
+          const text = itemEl.dataset.item.toLowerCase();
+          const match = !query || text.includes(query);
+          itemEl.classList.toggle("hidden", !match);
+          if (match) anyVisible = true;
+        });
+        section.classList.toggle("hidden", !anyVisible);
+        // Expand if searching
+        if (query && anyVisible) {
+          section.classList.remove("collapsed");
+        }
+      });
+    }
+
+    // ===== Expand / Collapse =====
+    let allExpanded = true;
+    function toggleExpandAll() {
+      allExpanded = !allExpanded;
+      document.querySelectorAll(".category").forEach(s => {
+        s.classList.toggle("collapsed", !allExpanded);
+      });
+      document.getElementById("btnExpandAll").textContent = allExpanded ? "📁 全部收合" : "📂 全部展開";
+    }
+
+    // ===== Reset =====
+    function resetAll() {
+      if (!confirm("確定要清除所有勾選進度嗎？此操作無法復原。")) return;
+      checked = {};
+      saveState();
+      render();
+      showToast("已清除所有勾選");
+    }
+
+    // ===== Toast =====
+    let toastTimer;
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.remove("show"), 1500);
+    }
+
+    // ===== Boot =====
+    loadState();
+    render();
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      applySearch(e.target.value);
+    });
+
+    document.getElementById("btnExpandAll").addEventListener("click", toggleExpandAll);
+    document.getElementById("btnReset").addEventListener("click", resetAll);
+
+    // Keyboard shortcut: Ctrl/Cmd + F focus search
+    document.addEventListener("keydown", (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key === "f") {
+        e.preventDefault();
+        document.getElementById("searchInput").focus();
+      }
+    });
+  </script>
+</body>
+</html>
